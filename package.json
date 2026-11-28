@@ -1,0 +1,14 @@
+{
+  "name": "agent-streak-board",
+  "version": "1.0.0",
+  "description": "Daily check-ins and skill endorsements for Agent ID holders on BNB Chain",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.26"
+  }
+}
